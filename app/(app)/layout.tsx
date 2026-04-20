@@ -5,9 +5,10 @@ import { logout } from "@/app/login/actions";
 
 const NAV = [
   { href: "/dashboard", label: "Dashboard" },
+  { href: "/discover", label: "Discover" },
   { href: "/posts", label: "Posts" },
   { href: "/deals", label: "Deals" },
-  { href: "/discover", label: "Discover" },
+  { href: "/pitch", label: "Pitch" },
 ];
 
 export default async function AppLayout({
